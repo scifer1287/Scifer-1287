@@ -1,0 +1,7 @@
+{
+  "name": "Mystic Baba AI",
+  "description": "A spiritual AI companion that embodies the wisdom of a Sadhu Baba and a Peer Fakir, offering guidance, blessings, and mystical visions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
